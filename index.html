@@ -22,6 +22,22 @@
 @media screen {
 .tabs button[aria-selected=true]{background:#D9C08A;border-color:#C4A35D;border-top-color:#B18F20;color:#2A2F33}
 .panel h2{background:#B18F20;color:#fff}
+}@media screen {
+    .panel h2 {
+        height: 126px;
+        min-height: 126px;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        box-sizing: border-box;
+    }
+}
+@media screen and (max-width:500px) {
+    .panel h2 {
+        width: auto;
+        height: 126px;
+        min-height: 126px;
+    }
 }
 </style></head><body><main class="app"><h1>Пять шагов, которые можно повторить в своей компании</h1><nav class="tabs" role="tablist" aria-label="Шаги экспресс-анализа"><button role="tab" id="t0" aria-controls="p0" aria-selected="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5M3 19h18M6 15l4-5 4 3 6-7"/></svg>Рентабельность продаж</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9h9"/></svg>Качество прибыли</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 5 9-5M12 12v9"/></svg>Оборотный капитал</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17l-4-4M21 16H4l4 4"/></svg>Прочие расчеты</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 8l13-5M21 11h-6a2 2 0 0 0 0 5h6"/></svg>Ликвидность</button></nav><div class="panels">
 <section class="panel active" id="p0" role="tabpanel" aria-labelledby="t0"><h2>Проверьте, как меняется рентабельность продаж</h2><p>По оборотам субсчетов счета 90 сопоставьте темпы роста выручки, себестоимости, коммерческих и управленческих расходов. Сравните показатели с предыдущим годом и последним утвержденным бюджетом.</p><p>Рассчитайте, сколько прибыли компания могла бы заработать при фактической выручке и прошлогодней рентабельности продаж. Сравните сумму с предварительной прибылью от продаж. Используйте результаты при обсуждении коммерческой стратегии, чтобы не допустить дальнейшего снижения рентабельности.</p></section>
